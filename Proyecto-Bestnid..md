@@ -1,3 +1,3 @@
 El viernes 17 de abril llevamos el bosquejo del modelado conceptual para poder diseñar la base de datos del sistema. Los ayudantes nos sugirieron que modificaciones llevar a cabo. Posteriormente nos sacaron las incertidumbres acerca de las historias de usuario. Finalmente se nos indico como se va a trabajar en pivotal tracker. 
-  Para antes del jueves 23 de abril debemos subir el modelo de entidad relación (en cualquier formato), las historias de usuario a pivotal tracker y las correcciones del la entrega anterior. 
- El jueves 23 de abril se sube la segunda entrega.
+  Para antes del jueves 23 de abril debemos subir el modelo de entidad relación (en cualquier formato), las historias de usuario a pivotal tracker y las correcciones del la entrega anterior.  
+  El jueves 23 de abril se sube la segunda entrega.
