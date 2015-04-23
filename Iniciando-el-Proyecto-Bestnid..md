@@ -1,0 +1,3 @@
+El viernes 20 de Marzo y viernes 27 de Marzo se realizaron dos entrevistas a Julieta y Emanuel en caracter de dueños de la empresa Bestid.
+El Viernes 3 de Abril, en base a las entrevistas realizadas se procedió a desarrollar un SRS de Especificación de requisitos del Software.Se entregaron dichos documentos a los ayudantes.
+La semana del 5 de Abril los ayudantes sugirieron modificaciones a llevar a cabo con respecto a la entrega antes mencionada.
