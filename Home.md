@@ -2,3 +2,4 @@ El viernes 20 de Marzo Julieta y Emanuel (dueños del sistema de software Bestni
 El viernes 27 de Marzo nos sacamos dudas que nos quedaron de la primer entrevista realizada en el primer encuentro el día 20 de marzo, y continuamos con la segunda entrevista.
 El día 21 de Abril se consulto via e-mail una duda con respecto a la información extra que debe guardar en el sistema de software un Usuario Registrado.
 El día Viernes 24 de Abril Julieta y Emanuel nos explicaron como desarrollar el PGP, el cual también pudimos sacarnos dudas con respecto a este.
+El dia 8 de mayo nos reencontramos nuevamente con los ayudantes (ya que el viernes primero de mayo no hubo clases) y nos explicaron punto por punto el documento "Riesgos". Además nos sacamos dudas con respecto a cuando empezar a programar el sistema de software. 
