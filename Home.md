@@ -1,2 +1,4 @@
-El viernes 20 de Marzo Julieta y Emanuel (dueños del sistema de software Bestnid) nos explicaron como sera la metodologia de la materia. 
-El viernes 27 de marzo nos sacamos dudas que nos quedaron de la primer entrevista ralizada en el primer encuentro el dia 20 de marzo, y continuamos con la segunda entrevista.
+El viernes 20 de Marzo Julieta y Emanuel (dueños del sistema de software Bestnid) nos explicaron como sera la metodología de la materia. 
+El viernes 27 de Marzo nos sacamos dudas que nos quedaron de la primer entrevista realizada en el primer encuentro el día 20 de marzo, y continuamos con la segunda entrevista.
+El día 21 de Abril se consulto via e-mail una duda con respecto a la información extra que debe guardar en el sistema de software un Usuario Registrado.
+El día Viernes 24 de Abril Julieta y Emanuel nos explicaron como desarrollar el PGP, el cual también pudimos sacarnos dudas con respecto a este.
