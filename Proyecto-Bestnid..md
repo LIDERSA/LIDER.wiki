@@ -6,3 +6,6 @@ El viernes 24 de Abril se delegaron actividades para realizar en las siguientes 
 1. Se redactó el documento PGP  (Plan de Gestión de Proyecto).
 2. Se alimento la Pila de producto y se corrigió errores en las Historias de Usuario, ya creadas.
 3.Se comenzó con el diseño de la base de datos en Access y su implementación.
+
+En la semana del 11 de Mayo nos reunimos para optimizar la base de datos de Bestnid.
+El día 22 de mayo nos reunimos para puntuar las historias de usuario que se encuentran en la pila de producto de Pivotal Tracker. También planeamos la forma que se programarán dichas historias de usuario.
