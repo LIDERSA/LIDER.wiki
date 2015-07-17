@@ -5,7 +5,7 @@ Juan Lawrie.
 Mayra Luengo Orellano.
 
 
-10/04/15 
+### Editado el 10/04/15 
 
 * Scrum Team:
 
@@ -18,7 +18,7 @@ Daniel Martin
 
 
 
-01/05/15
+### Editado el 01/05/15
 
 * Scrum Team:
 
@@ -31,7 +31,7 @@ Juan Lawrie.
 
 
 
-22/05/15
+### Editado el 22/05/15
 
 * Scrum Team:
 
@@ -43,7 +43,7 @@ Mayra Luengo Orellano.
 Daniel Martin.
 
 
-09/06/15
+### Editado el 09/06/15
 
 * Scrum Team
 
@@ -57,7 +57,7 @@ Juan Lawrie.
 
 
 
-23/06/15
+### Editado el 23/06/15
 
 * Scrum Team:
 
@@ -69,7 +69,7 @@ Juan Lawrie.
 Mayra Luengo Orellano.
 
 
-02/06/15
+### Editado el 02/06/15
 
 * Scrum Team:
 
