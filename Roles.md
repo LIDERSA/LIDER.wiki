@@ -18,7 +18,7 @@ Daniel Martin
 
 
 
-14/05/15
+01/05/15
 
 Scrum Team:
 
@@ -31,7 +31,7 @@ Juan Lawrie.
 
 
 
-24/06/15
+22/05/15
 
 Scrum Team:
 
@@ -42,5 +42,37 @@ Scrum Master:
 
 Daniel Martin.
 
+
+09/06/15
+
+Scrum Team
+
+Mayra Luengo Orellano.
+Daniel Martin.
+
+
+Scrum Master
+Juan Lawrie.
+
+
+
+23/06/15
+
+Scrum Team:
+Daniel Martin.
+Juan Lawrie.
+
+Scrum Master:
+Mayra Luengo Orellano.
+
+
+02/06/15
+
+Scrum Team:
+Juan Lawrie.
+Mayra Luengo Orellano.
+
+Scrum Master:
+Daniel Martin.
 
 
