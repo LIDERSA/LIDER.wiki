@@ -1,16 +1,19 @@
 # INTEGRANTES
 
 Daniel Martin.
-Juan Lawrie.
-Mayra Luengo Orellano.
+
+Juan Andres Lawrie.
+
+Mayra Anabela Luengo Orellano.
 
 
 ### Editado el 10/04/15 
 
 * Scrum Team:
 
-Juan Lawrie.
-Mayra Luengo Orellano.
+Juan Andres Lawrie.
+
+Mayra Anabela Luengo Orellano.
 
 * Scrum Master:
 
@@ -22,12 +25,13 @@ Daniel Martin
 
 * Scrum Team:
 
-Mayra Luengo Orellano.
+Mayra Anabela Luengo Orellano.
+
 Daniel Martin.
 
 * Scrum Master
 
-Juan Lawrie.
+Juan Andres Lawrie.
 
 
 
@@ -35,8 +39,9 @@ Juan Lawrie.
 
 * Scrum Team:
 
-Juan Lawrie.
-Mayra Luengo Orellano.
+Juan Andres Lawrie.
+
+Mayra Anabela Luengo Orellano.
 
 * Scrum Master:
 
@@ -47,13 +52,14 @@ Daniel Martin.
 
 * Scrum Team
 
-Mayra Luengo Orellano.
+Mayra Anabela Luengo Orellano.
+
 Daniel Martin.
 
 
 * Scrum Master
 
-Juan Lawrie.
+Juan Andres Lawrie.
 
 
 
@@ -62,19 +68,21 @@ Juan Lawrie.
 * Scrum Team:
 
 Daniel Martin.
-Juan Lawrie.
+
+Juan Andres Lawrie.
 
 * Scrum Master:
 
-Mayra Luengo Orellano.
+Mayra Anabela Luengo Orellano.
 
 
 ### Editado el 02/06/15
 
 * Scrum Team:
 
-Juan Lawrie.
-Mayra Luengo Orellano.
+Juan Andres Lawrie.
+
+Mayra Anabela Luengo Orellano.
 
 * Scrum Master:
 
