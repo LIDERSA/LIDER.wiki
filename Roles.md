@@ -7,12 +7,12 @@ Mayra Luengo Orellano.
 
 10/04/15 
 
-Scrum Team:
+* Scrum Team:
 
 Juan Lawrie.
 Mayra Luengo Orellano.
 
-****Scrum Master:
+* Scrum Master:
 
 Daniel Martin 
 
@@ -20,12 +20,12 @@ Daniel Martin
 
 01/05/15
 
-Scrum Team:
+* Scrum Team:
 
 Mayra Luengo Orellano.
 Daniel Martin.
 
-Scrum Master
+* Scrum Master
 
 Juan Lawrie.
 
@@ -33,46 +33,51 @@ Juan Lawrie.
 
 22/05/15
 
-Scrum Team:
+* Scrum Team:
 
 Juan Lawrie.
 Mayra Luengo Orellano.
 
-Scrum Master:
+* Scrum Master:
 
 Daniel Martin.
 
 
 09/06/15
 
-Scrum Team
+* Scrum Team
 
 Mayra Luengo Orellano.
 Daniel Martin.
 
 
-Scrum Master
+* Scrum Master
+
 Juan Lawrie.
 
 
 
 23/06/15
 
-Scrum Team:
+* Scrum Team:
+
 Daniel Martin.
 Juan Lawrie.
 
-Scrum Master:
+* Scrum Master:
+
 Mayra Luengo Orellano.
 
 
 02/06/15
 
-Scrum Team:
+* Scrum Team:
+
 Juan Lawrie.
 Mayra Luengo Orellano.
 
-Scrum Master:
+* Scrum Master:
+
 Daniel Martin.
 
 
